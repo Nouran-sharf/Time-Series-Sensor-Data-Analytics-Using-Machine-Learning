@@ -1,0 +1,228 @@
+{
+  "model_name": "RandomForestClassifier",
+  "dataset_summary": {
+    "train_windows": 7352,
+    "test_windows": 2947,
+    "n_features": 72,
+    "train_subjects": 21,
+    "test_subjects": 9,
+    "subject_overlap": [],
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  "accuracy": 0.8344,
+  "macro_precision": 0.8368,
+  "macro_recall": 0.8296,
+  "macro_f1": 0.8321,
+  "weighted_precision": 0.8385,
+  "weighted_recall": 0.8344,
+  "weighted_f1": 0.8354,
+  "training_time_sec": 0.393,
+  "single_window_inference_ms": 9.653,
+  "pipeline_joblib_kb": 1381.68,
+  "forest_complexity": {
+    "n_estimators": 100,
+    "total_nodes": 62520,
+    "total_leaves": 31310,
+    "max_tree_depth": 30,
+    "estimated_c_flash_kb_12b_node": 732.66
+  },
+  "per_class": [
+    {
+      "activity": "WALKING",
+      "precision": 0.6913,
+      "recall": 0.7177,
+      "f1_score": 0.7043,
+      "support": 496
+    },
+    {
+      "activity": "WALKING_UPSTAIRS",
+      "precision": 0.69,
+      "recall": 0.7325,
+      "f1_score": 0.7106,
+      "support": 471
+    },
+    {
+      "activity": "WALKING_DOWNSTAIRS",
+      "precision": 0.9059,
+      "recall": 0.8024,
+      "f1_score": 0.851,
+      "support": 420
+    },
+    {
+      "activity": "SITTING",
+      "precision": 0.8894,
+      "recall": 0.8187,
+      "f1_score": 0.8526,
+      "support": 491
+    },
+    {
+      "activity": "STANDING",
+      "precision": 0.8441,
+      "recall": 0.906,
+      "f1_score": 0.874,
+      "support": 532
+    },
+    {
+      "activity": "LAYING",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 537
+    }
+  ],
+  "confusion_matrix": [
+    [
+      356,
+      111,
+      29,
+      0,
+      0,
+      0
+    ],
+    [
+      120,
+      345,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      39,
+      44,
+      337,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      402,
+      89,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      50,
+      482,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "top_10_features": [
+    {
+      "feature": "total_acc_x_mean",
+      "importance": 0.06992184778438264,
+      "importance_pct": 6.992
+    },
+    {
+      "feature": "total_acc_x_max",
+      "importance": 0.06441593582049117,
+      "importance_pct": 6.442
+    },
+    {
+      "feature": "total_acc_y_mean",
+      "importance": 0.06031538414731138,
+      "importance_pct": 6.032
+    },
+    {
+      "feature": "total_acc_mag_max",
+      "importance": 0.057202346607136856,
+      "importance_pct": 5.72
+    },
+    {
+      "feature": "total_acc_mag_std",
+      "importance": 0.045234772275174105,
+      "importance_pct": 4.523
+    },
+    {
+      "feature": "total_acc_x_rms",
+      "importance": 0.037007997912492555,
+      "importance_pct": 3.701
+    },
+    {
+      "feature": "total_acc_x_min",
+      "importance": 0.03495692896245727,
+      "importance_pct": 3.496
+    },
+    {
+      "feature": "total_acc_y_max",
+      "importance": 0.03454922070684027,
+      "importance_pct": 3.455
+    },
+    {
+      "feature": "body_acc_x_max",
+      "importance": 0.03190543896149773,
+      "importance_pct": 3.191
+    },
+    {
+      "feature": "total_acc_y_min",
+      "importance": 0.02935432108434033,
+      "importance_pct": 2.935
+    }
+  ],
+  "embedded_tradeoffs": [
+    {
+      "config_name": "Tiny (10 trees, depth 8)",
+      "n_estimators": 10,
+      "max_depth_setting": "8",
+      "actual_max_depth": 8,
+      "total_nodes": 2086,
+      "estimated_c_flash_kb": 24.45,
+      "test_accuracy": 0.8025,
+      "macro_f1": 0.7999
+    },
+    {
+      "config_name": "Small (20 trees, depth 10)",
+      "n_estimators": 20,
+      "max_depth_setting": "10",
+      "actual_max_depth": 10,
+      "total_nodes": 7146,
+      "estimated_c_flash_kb": 83.74,
+      "test_accuracy": 0.8405,
+      "macro_f1": 0.8378
+    },
+    {
+      "config_name": "Medium (30 trees, depth 12)",
+      "n_estimators": 30,
+      "max_depth_setting": "12",
+      "actual_max_depth": 12,
+      "total_nodes": 14498,
+      "estimated_c_flash_kb": 169.9,
+      "test_accuracy": 0.8188,
+      "macro_f1": 0.8168
+    },
+    {
+      "config_name": "Compact (50 trees, depth 14)",
+      "n_estimators": 50,
+      "max_depth_setting": "14",
+      "actual_max_depth": 14,
+      "total_nodes": 27998,
+      "estimated_c_flash_kb": 328.1,
+      "test_accuracy": 0.8256,
+      "macro_f1": 0.8235
+    },
+    {
+      "config_name": "Full (100 trees, unlimited)",
+      "n_estimators": 100,
+      "max_depth_setting": "None",
+      "actual_max_depth": 30,
+      "total_nodes": 62520,
+      "estimated_c_flash_kb": 732.66,
+      "test_accuracy": 0.8344,
+      "macro_f1": 0.8321
+    }
+  ]
+}

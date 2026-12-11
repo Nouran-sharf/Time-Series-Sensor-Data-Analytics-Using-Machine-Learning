@@ -44,3 +44,8 @@ pip install -r requirements.txt
 2. Open and run all cells in `Time_Series_Sensor_Data_Analytics.ipynb` (Jupyter / VS Code).
 
 All outputs, the saved model, and all 6 figures in `figures/` will be generated automatically.
+
+
+
+##dataset link:
+https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
